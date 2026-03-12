@@ -3,6 +3,10 @@
 //Transient Thermal & Structural Analysis of FDM-Printed Turbine Blade
 ### Simulation of Additive Manufacturing Process Using ANSYS
 
+<p align="center">
+  <img src="" width="600"/>
+</p>
+
 ---
 
 ## 📌 Project Overview
