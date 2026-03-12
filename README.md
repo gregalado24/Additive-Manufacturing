@@ -4,7 +4,7 @@
 ### Simulation of Additive Manufacturing Process Using ANSYS
 
 <p align="center">
-  <img src="" width="600"/>
+  <img src="mesh.png" width="600"/>
 </p>
 
 ---
